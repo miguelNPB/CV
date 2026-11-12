@@ -99,7 +99,7 @@
   },
   "skill_pcg": {
     "en": "Procedural content generation",
-    "es": "Generación contenido procedural"
+    "es": "Generación de contenido procedural"
   },
   "skill_tools": {
     "en": "Tools",
@@ -107,7 +107,7 @@
   },
   "skill_pipeline": {
     "en": "Graphics pipelines knowledge",
-    "es": "Conocimiento de pipelines de gráficos"
+    "es": "Pipelines de gráficos"
   },
   "skill_3d": {
     "en": "3D Generalist",
@@ -135,8 +135,8 @@
     "es": "Artista Técnico junior"
   },
   "exp1_info": {
-    "en": "-Significant optimization for two 2D games with different needs<br>-Design and production of VFX and Shaders<br>-Creation of a tool to see memory on runtime for Unity",
-    "es": "-Optimización importante para dos juegos 2D con distintas necesidades<br>-Diseño y producción de VFX y Shaders<br>-Creación de tool visor de memoria en runtime para Unity"
+    "en": "- Significant optimization for two 2D Unity games with different needs<br>-Design and production of VFX and Shaders<br>- Development of a modular project validation tool that runs checks to ensure proper development<br>- Creation of a tool to see detailed memory usage on runtime for Unity",
+    "es": "- Optimización importante para dos juegos 2D en Unity con distintas necesidades<br>-Diseño y producción de VFX y Shaders<br>- Desarrollo de una tool de validación de proyecto modular, que ejecuta varias comprobaciones para asegurar un desarrollo óptimo<br>- Creación de tool visor de memoria detallado en runtime para Unity"
   },
 
   "exp2_role": {
@@ -144,8 +144,8 @@
     "es": "Desarrollador de juegos en Realidad Mixta"
   },
   "exp2_info": {
-    "en": "- Programming with Oculus Interaction SDK in Unity<br>-Design and production of VFX and Shaders<br>-Basic rigging of models and general work as generalist 3D",
-    "es": "- Programación con Oculus Interaction SDK en Unity<br>-Diseño y producción de VFX y Shaders<br>-Rigging básico de modelos y trabajo general como generalista 3D"
+    "en": "- Programming with Oculus Interaction SDK in Unity<br>- Design and production of VFX and Shaders<br>-Basic rigging of models and general work as generalist 3D",
+    "es": "- Programación con Oculus Interaction SDK en Unity<br>- Diseño y producción de VFX y Shaders<br>-Rigging básico de modelos y trabajo general como generalista 3D"
   },
   "games_prev_aria": {
     "en": "Previous game",
@@ -198,21 +198,25 @@
     "en": "See more",
     "es": "Ver más"
   },
-  "edu1_degree": {
+  "edu_university_degree": {
     "en": "Bachelor's Degree in Video Game Design and Development",
     "es": "Grado Diseño y Desarrollo de Videojuegos"
   },
-  "edu1_university": {
+  "edu_university_place": {
     "en": "Complutense University of Madrid",
     "es": "Universidad Complutense de Madrid"
   },
-  "edu1_university_extra": {
-    "en": "-Creation of a videogame engine from the ground up, using OGRE3D, FMOD, Physx, LUA and SDL2.<br>-Development for the PS5 platform.",
-    "es": "-Creación de un motor de videojuegos desde cero, usando OGRE3D, FMOD, Physx, LUA y SDL2.<br>-Desarrollo para la plataforma PS5."
+  "edu_university_extra": {
+    "en": "- Development of various game projects, as well as participating in game jams<br>- Creation of a videogame engine from the ground up, using OGRE3D, FMOD, Physx, LUA and SDL2.<br>- Development for the PS5 platform.",
+    "es": "- Desarrollo de varios proyectos de videojeugos, y participación en múltiples game jams<br>- Creación de un motor de videojuegos desde cero, usando OGRE3D, FMOD, Physx, LUA y SDL2.<br>- Desarrollo para la plataforma PS5."
   },
-  "edu2_degree": {
+  "edu_c1": {
     "en": "Cambridge C1 English",
     "es": "C1 Inglés Cambridge"
+  },
+  "edu_vfxapprentice_extra": {
+    "en": "- Professional mentorship and feedback for VFX development",
+    "es": "- Mentoría profesional para el desarrollo de VFX"
   },
 
   "footer_copyright": {

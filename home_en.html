@@ -100,7 +100,7 @@
         
         <div class="d-flex flex-column align-items-center">
           <h1 class="section-intro-text pb-4"> About me </h1>
-         <p class="text-center mx-5 about-me-text">Im Miguel, a <b>Technical Artist</b> specialized in VFX, <b>shaders, optimization, tools, procedural creation and more</b>. I have <b>1 year of experience</b> in the industry and Im looking for my next step in it.<br>On this website you will see highlighted pieces from my portfolio, as well as games and projects I have taken part in, and my experience and education. To see more of my portfolio, along with breakdowns of my work, check out my <b><a href='https://miguelnpb.artstation.com/' style='color: inherit;'>Artstation</a></b><br>Creating video games has been my passion since I was a kid, and Im a team oriented worker, efficient, sociable, disciplined and resourceful.</p>
+         <p class="text-center mx-5 about-me-text">Im Miguel, a <b>Technical Artist</b> specialized in VFX, <b>shaders, optimization, tools, procedural creation and more</b>. I have <b>1 year of experience</b> in the industry and Im looking for my next step in it.<br>On this website you will see highlighted pieces from my portfolio, as well as games and projects I have taken part in, my experience and education. To see more of my portfolio, along with breakdowns of my work, check out my <b><a href='https://miguelnpb.artstation.com/' style='color: inherit;'>Artstation</a></b>.<br>Creating video games has been my passion since I was a kid, and Im a team oriented worker, efficient, sociable, disciplined and resolutive.</p>
           <div class="d-flex col-10">
             <table class="table tabla-datos-personales w-100">
               <tbody>
@@ -219,8 +219,16 @@
                 <p class="habilidades-texto">Krita</p>
               </div>
               <div class="habilidades-item">
+                <img class="habilidades-icono" src="assets/photoshop_logo.png">
+                <p class="habilidades-texto">Photoshop</p>
+              </div>
+              <div class="habilidades-item">
                 <img class="habilidades-icono" src="assets/substance_designer_logo.png">
                 <p class="habilidades-texto">Substance <br>Designer</p>
+              </div>
+              <div class="habilidades-item">
+                <img class="habilidades-icono" src="assets/renderdoc_logo.png">
+                <p class="habilidades-texto">RenderDoc</p>
               </div>
               <div class="habilidades-item">
                 <img class="habilidades-icono" src="assets/houdini_logo.png">
@@ -317,10 +325,12 @@
                 <img class="habilidades-icono" src="assets/softskills_logo.png">
                 <p class="habilidades-texto">Soft Skills</p>
               </div>
-              <div class="habilidades-item">
-                <img class="habilidades-icono" src="assets/documentation_icon.png">
-                <p class="habilidades-texto-smaller">Documentation</p>
-              </div>
+              <!--
+                <div class="habilidades-item">
+                  <img class="habilidades-icono" src="assets/documentation_icon.png">
+                  <p class="habilidades-texto-smaller">Documentation</p>
+                </div> 
+              -->
               <div class="habilidades-item">
                 <img class="habilidades-icono" src="assets/ingles_logo.png">
                 <p class="habilidades-texto">English C1</p>
@@ -371,7 +381,7 @@
                   </div>
                   <div class="juegos-texto">
                     <h2 class="juegos-titulo">Candela Bros</h2>
-                    <p class="juegos-descripcion">Developed for the Global Game Jam 2026. Two-player puzzle game where each character has a colored light aura that must be combined to create new colors and clear levels. I took part in designing and creating the shader and the additive color system, as well as several VFX and programming tasks. </p>
+                    <p class="juegos-descripcion">Developed for the Global Game Jam 2026. Two-player puzzle game where each character has a colored light aura that must be combined to create new colors and clear levels. I took part in designing and creating the shader and the additive color system, as well as some VFX and programming tasks. </p>
                     <a class="juegos-boton" href="https://jesuggc.itch.io/candela-bros" target="_blank" rel="noopener">
                       See more
                     </a>
@@ -426,11 +436,11 @@
             <div class="col-2 col-md-2 text-center">
               <img src="assets/noname_logo.png" class="img-fluid" alt="Noname Studios logo">
             </div>
-            <div class="col-8 col-md-5">
+            <div class="col-8 col-md-6">
               <p class="educacion-texto-year mb-0">2026 / 1 &nbsp - &nbsp ...</p>
               <p class="educacion-texto-title mb-0">Noname Studios</p>
               <p class="educacion-texto-year mb-0">Junior Technical Artist</p>
-              <p class="educacion-texto-extra mb-0">-Significant optimization for two 2D games with different needs<br>-Design and production of VFX and Shaders<br>-Creation of a tool to see memory on runtime for Unity</p>
+              <p class="educacion-texto-extra mb-0">- Significant optimization for two 2D Unity games with different needs<br>-Design and production of VFX and Shaders<br>- Development of a modular project validation tool that runs checks to ensure proper development<br>- Creation of a tool to see detailed memory usage on runtime for Unity</p>
             </div>
           </div>
 
@@ -438,11 +448,11 @@
             <div class="col-2 col-md-2 text-center">
               <img src="assets/lokexperience_logo.png" class="img-fluid" alt="LokExperience logo">
             </div>
-            <div class="col-8 col-md-5">
+            <div class="col-8 col-md-6">
               <p class="educacion-texto-year mb-0">2025 / 9 &nbsp - &nbsp 2025 / 12</p>
               <p class="educacion-texto-title mb-0">LokExperience</p>
               <p class="educacion-texto-year mb-0">Mixed Reality Game Developer</p>
-              <p class="educacion-texto-extra mb-0">- Programming with Oculus Interaction SDK in Unity<br>-Design and production of VFX and Shaders<br>-Basic rigging of models and general work as generalist 3D</p>
+              <p class="educacion-texto-extra mb-0">- Programming with Oculus Interaction SDK in Unity<br>- Design and production of VFX and Shaders<br>-Basic rigging of models and general work as generalist 3D</p>
             </div>
           </div>
 
@@ -457,15 +467,27 @@
 
         <div class="lista-educacion d-flex flex-column col-12 mx-auto gap-4">
 
+
+          <div class="d-flex flex-row align-items-center justify-content-center text-start gap-3 p-3 rounded">
+            <div class="col-2 col-md-2 text-center">
+              <img src="assets/vfxapprentice_logo.png" class="img-fluid" alt="Complutense University logo">
+            </div>
+            <div class="col-8 col-md-6">
+              <p class="educacion-texto-title mb-0">VFXApprentice - Portfolio bootcamp</p>
+              <p class="educacion-texto-year mb-0">2026/9-2026/12</p>
+              <p class="educacion-texto-extra mb-0">- Professional mentorship and feedback for VFX development</p>
+            </div>
+          </div>
+
           <div class="d-flex flex-row align-items-center justify-content-center text-start gap-3 p-3 rounded">
             <div class="col-2 col-md-2 text-center">
               <img src="assets/ucm_logo.png" class="img-fluid" alt="Complutense University logo">
             </div>
-            <div class="col-8 col-md-5">
+            <div class="col-8 col-md-6">
               <p class="educacion-texto-title mb-0">Bachelor's Degree in Video Game Design and Development</p>
               <p class="educacion-texto-year mb-0">2022-2026</p>
               <p class="educacion-texto-year mb-0">Complutense University of Madrid</p>
-              <p class="educacion-texto-extra mb-0">-Creation of a videogame engine from the ground up, using OGRE3D, FMOD, Physx, LUA and SDL2.<br>-Development for the PS5 platform.</p>
+              <p class="educacion-texto-extra mb-0">- Development of various game projects, as well as participating in game jams<br>- Creation of a videogame engine from the ground up, using OGRE3D, FMOD, Physx, LUA and SDL2.<br>- Development for the PS5 platform.</p>
             </div>
           </div>
           
@@ -473,7 +495,7 @@
             <div class="col-2 col-md-2 text-center">
               <img src="assets/cambridge_logo.png" class="img-fluid" alt="Cambridge English logo">
             </div>
-            <div class="col-8 col-md-5">
+            <div class="col-8 col-md-6">
               <p class="educacion-texto-title mb-0">Cambridge C1 English</p>
               <p class="educacion-texto-year mb-0">2021 / 10</p>
             </div>
