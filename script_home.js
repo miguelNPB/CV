@@ -6,30 +6,20 @@ const navLinks = containerNav.getElementsByTagName('a');
 
 // MENU LATERAL
 
-const mobileQuery = window.matchMedia('(max-width: 767px)');
+const mobileQuery = window.matchMedia('(width < 768px)');
 
-if (mobileQuery.matches) {
-  contentDiv.classList.add('hidden');
-}
-
-mobileQuery.addEventListener('change', (e) => {
-  if (e.matches) {
-    contentDiv.classList.add('hidden');
-  } else {
-    contentDiv.classList.remove('hidden');
-  }
+mobileQuery.addEventListener('change', () => {
+  contentDiv.classList.remove('is-open');
 });
 
 hamburguerButton.addEventListener('click', () => {
   if (!mobileQuery.matches) return;
-  contentDiv.classList.toggle('hidden');
+  contentDiv.classList.toggle('is-open');
 });
 
 Array.from(navLinks).forEach((link) => {
   link.addEventListener('click', () => {
-    if (mobileQuery.matches) {
-      contentDiv.classList.add('hidden');
-    }
+    contentDiv.classList.remove('is-open');
   });
 });
 

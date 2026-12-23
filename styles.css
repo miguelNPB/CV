@@ -95,7 +95,9 @@ td { font-size: 1vw; }
 .navegacion-lateral-text {
   font-family: "Now", sans-serif;
   font-weight: 200;
-  font-size: 2em;
+  font-size: clamp(1rem, 2.2vw, 2rem);
+  overflow-wrap: anywhere;
+  padding-inline: 0.25rem;
 }
 
 .navegacion-lateral-footer-element-container {
@@ -108,23 +110,21 @@ td { font-size: 1vw; }
   font-weight: 600;
 }
 
-.navegacion-lateral-logo-img{
+.navegacion-lateral-logo-img {
   display: flex;
   justify-content: center;
-  align-items: center;
-  padding: 0 6rem;
+  padding-inline: 0.75rem;
+}
+
+.navegacion-lateral-logo-img img {
+  width: min(60%, 8rem);
 }
 
 #contentDiv {
   opacity: 1;
   max-height: 100%;
-  overflow: hidden;
+  overflow: hidden auto;
   transition: opacity 0.5s ease, max-height 0.5s ease;
-}
-
-#contentDiv.hidden {
-  opacity: 0;
-  max-height: 0;
 }
 
 #toggleButton {
@@ -139,7 +139,15 @@ td { font-size: 1vw; }
   width: 15vw;
 }
 
-@media only screen and (max-width: 767px) {
+@media only screen and (width < 768px) {
+  #contentDiv:not(.is-open) {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: opacity 0.5s ease, max-height 0.5s ease, visibility 0s 0.5s;
+  }
+
   .navegacion-lateral-footer-element-text { font-size: 5vw !important; }
 
   .navegacion-lateral-text{
@@ -174,7 +182,7 @@ td { font-size: 1vw; }
 
 .intro-text-footer {
   font-family: "Now", serif;
-  font-size: 4vh;
+  font-size: clamp(1.25rem, 4vh, 3vw);
   font-style: italic;
   color: rgb(87, 9, 9);
 }
@@ -191,20 +199,29 @@ td { font-size: 1vw; }
   font-size: 1.1em;
 }
 
-@media only screen and (max-width: 767px) {
-  .container-foto-intro { padding-left: 0vw !important; }
+.tabla-datos-personales th {
+  width: 50%;
+}
+
+.tabla-datos-personales td {
+  overflow-wrap: anywhere;
+}
+
+@media only screen and (width < 768px) {
+  .container-foto-intro { padding-inline: 1rem; }
   .intro-text {
-    font-size: 13vw !important;
+    font-size: clamp(2rem, 10.5vw, 5rem);
     text-align: center;
   }
   .intro-text-footer {
-    font-size: 5vw !important;
+    font-size: 5vw;
     text-align: center;
   }
   .about-me-text { font-size: 4vw !important; }
   .tabla-datos-personales,
   .tabla-datos-personales th,
   .tabla-datos-personales td { font-size: 0.9em !important; }
+  .tabla-datos-personales th { width: 35%; }
 }
 
 
