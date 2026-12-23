@@ -23,19 +23,48 @@ Array.from(navLinks).forEach((link) => {
   });
 });
 
-// VIDEOS: PAUSAR/REANUDAR SEGUN VISIBILIDAD
+// VIDEOS: CARGAR AL ACERCARSE Y REPRODUCIR SOLO SI ESTAN VISIBLES
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.play();
-    } else {
-      entry.target.pause();
-    }
+const portfolioVideos = document.querySelectorAll('.portfolio-video[data-src]');
+
+function loadPortfolioVideo(video) {
+  if (!video.hasAttribute('src')) {
+    video.src = video.dataset.src;
+  }
+}
+
+if ('IntersectionObserver' in window) {
+  const loadObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(({ target, isIntersecting }) => {
+      if (!isIntersecting) return;
+      loadPortfolioVideo(target);
+      observer.unobserve(target);
+    });
+  }, { rootMargin: '250px 0px' });
+
+  const playbackObserver = new IntersectionObserver(entries => {
+    entries.forEach(({ target, intersectionRatio }) => {
+      if (intersectionRatio < 0.1) {
+        target.pause();
+        return;
+      }
+
+      loadPortfolioVideo(target);
+      // El navegador puede bloquear la reproducción automática o el usuario puede salir del vídeo.
+      target.play().catch(() => {});
+    });
+  }, { threshold: 0.1 });
+
+  portfolioVideos.forEach(video => {
+    loadObserver.observe(video);
+    playbackObserver.observe(video);
   });
-}, { threshold: 0.1 });
-
-document.querySelectorAll('video').forEach(video => observer.observe(video));
+} else {
+  portfolioVideos.forEach(video => {
+    video.autoplay = true;
+    loadPortfolioVideo(video);
+  });
+}
 
 // CARRUSEL DE JUEGOS
 
