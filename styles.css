@@ -21,26 +21,63 @@
 /* GLOBAL / RESET                                                   */
 /* =============================================================== */
 
+:root {
+  color-scheme: light;
+  --page-bg: #fefbff;
+  --page-glow: #e8e3f8;
+  --sidebar-bg: #f1edf8;
+  --text: #383448;
+  --heading: #24203b;
+  --muted: #0a0a0a;
+  --accent: #51439c;
+  --accent-hover: #3e327e;
+  --on-accent: #fff;
+  --line: #dcd5e8;
+}
+
 body, html {
   overflow-x: hidden;
   margin: 0;
   width: 100%;
 }
 
-h1 {
-  color: rgb(87, 9, 9);
+body {
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 75% 48rem at 76% 0, var(--page-glow), transparent),
+    radial-gradient(ellipse 48% 42rem at 25% 17%, var(--page-glow), transparent),
+    radial-gradient(ellipse 43% 38rem at 92% 34%, var(--page-glow), transparent),
+    radial-gradient(ellipse 52% 46rem at 56% 52%, var(--page-glow), transparent),
+    radial-gradient(ellipse 46% 41rem at 23% 73%, var(--page-glow), transparent),
+    radial-gradient(ellipse 51% 39rem at 84% 94%, var(--page-glow), transparent)
+    var(--page-bg);
 }
 
-p, h2, h3, h4, h5, h6 {
-  color: rgb(87, 9, 9);
+h1, h2, h3, h4, h5, h6 {
+  color: var(--heading);
+}
+
+a { color: var(--accent); }
+a:hover { color: var(--accent-hover); }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+footer {
+  color: var(--muted);
 }
 
 hr {
   margin-left: 2vw;
   margin-right: 2vw;
   margin-top: 5vh;
-  border-radius: 3px;
-  border: 5px solid rgb(92, 116, 87);
+  border: 0;
+  height: 1px;
+  background: var(--line);
+  opacity: 1;
 }
 
 li::marker {
@@ -54,7 +91,6 @@ td { font-size: 1vw; }
   font-family: "Now", serif;
   font-size: 5vw;
   font-weight: 100;
-  color: rgb(92, 116, 87);
 }
 
 @media only screen and (max-width: 767px) {
@@ -64,40 +100,29 @@ td { font-size: 1vw; }
   .section-intro-text { font-size: 12vw !important; }
 }
 
-.background-gradient {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: -1;
-  background-image: url('assets/background.png');
-  background-repeat: repeat, no-repeat;
-  background-size: 100 100, cover;
-  will-change: background-position;
-}
-
-
 /* =============================================================== */
 /* NAVEGACIÓN LATERAL                                                */
 /* =============================================================== */
 
 .navegacion-lateral-container {
   height: 100vh;
-  background-image: url('assets/diagonalpattern.png');
-  background-repeat: repeat, no-repeat;
-  background-size: 25, cover;
+  background-color: var(--sidebar-bg);
+  border-inline-end: 1px solid var(--line);
   z-index: 99;
-  color: rgb(87, 9, 9);
-  will-change: background-position;
 }
 
 .navegacion-lateral-text {
   font-family: "Now", sans-serif;
   font-weight: 200;
   font-size: clamp(1rem, 2.2vw, 2rem);
+  color: var(--text);
   overflow-wrap: anywhere;
   padding-inline: 0.25rem;
+}
+
+.navegacion-lateral-text:hover,
+.navegacion-lateral-text:focus-visible {
+  color: var(--accent-hover);
 }
 
 .navegacion-lateral-footer-element-container {
@@ -117,7 +142,12 @@ td { font-size: 1vw; }
 }
 
 .navegacion-lateral-logo-img img {
-  width: min(60%, 8rem);
+  width: min(70%, 15rem);
+}
+
+.navegacion-lateral-logo-img img,
+.navegacion-lateral-footer-element-container img {
+  filter: grayscale(1) brightness(0.55);
 }
 
 #contentDiv {
@@ -137,6 +167,10 @@ td { font-size: 1vw; }
   border: none;
   z-index: 100;
   width: 15vw;
+}
+
+.button-toggle-nav img {
+  filter: drop-shadow(0 1px 2px var(--page-bg));
 }
 
 @media only screen and (width < 768px) {
@@ -177,25 +211,28 @@ td { font-size: 1vw; }
 .intro-text {
   font-family: "Now", serif;
   font-size: 8vw;
-  color: rgb(92, 116, 87);
 }
 
 .intro-text-footer {
   font-family: "Now", serif;
   font-size: clamp(1.25rem, 4vh, 3vw);
   font-style: italic;
-  color: rgb(87, 9, 9);
+  color: var(--accent);
 }
 
 .about-me-text {
   font-size: 1.2vw;
 }
 
-.tabla-datos-personales,
+.tabla-datos-personales {
+  --bs-table-color: var(--text);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--line);
+  font-size: 1.1em;
+}
+
 .tabla-datos-personales th,
 .tabla-datos-personales td {
-  color: rgb(87, 9, 9);
-  background-color: transparent;
   font-size: 1.1em;
 }
 
@@ -322,12 +359,14 @@ td { font-size: 1vw; }
   font-size: 1.35vw;
   font-weight: 200;
   font-family: "Now", sans-serif;
+  color: var(--muted);
 }
 
 .educacion-texto-title {
   font-size: 2vw;
   font-weight: 600;
   font-family: "Now", sans-serif;
+  color: var(--heading);
 }
 
 .educacion-texto-extra {
@@ -388,7 +427,7 @@ td { font-size: 1vw; }
   font-family: "Now-Light", sans-serif;
   font-weight: 200;
   font-size: 3vw;
-  color: rgb(0, 107, 23);
+  color: var(--accent);
 }
 
 .portfolio-video {
@@ -419,9 +458,9 @@ td { font-size: 1vw; }
   background: none;
 }
 
-.portfolio-button-selected { color: rgb(174, 0, 0); }
+.portfolio-button-selected { color: var(--accent); }
 .portfolio-icon-hidden     { display: none; }
-.portfolio-link-artstation { color: blue; }
+.portfolio-link-artstation { color: var(--accent); }
 
 @media only screen and (max-width: 767px) {
   .portfolio-button-text { font-size: 6vw !important; }
@@ -523,7 +562,6 @@ td { font-size: 1vw; }
   font-family: "Now", serif;
   font-size: 2.8vw;
   font-weight: 600;
-  color: rgb(92, 116, 87);
   margin: 0 0 0.5rem 0;
   line-height: 1.1;
 }
@@ -532,7 +570,6 @@ td { font-size: 1vw; }
   font-family: "Now-Light", sans-serif;
   font-size: 1.1vw;
   font-weight: 200;
-  color: rgb(87, 9, 9);
   line-height: 1.5;
   margin: 0;
 }
@@ -544,17 +581,17 @@ td { font-size: 1vw; }
   font-family: "Now", sans-serif;
   font-weight: 500;
   font-size: 1.1vw;
-  color: #ffffff;
-  background-color: rgb(92, 116, 87);
-  border: 2px solid rgb(92, 116, 87);
+  color: var(--on-accent);
+  background-color: var(--accent);
+  border: 2px solid transparent;
   border-radius: 999px;
   text-decoration: none;
   transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .juegos-boton:hover {
-  background-color: transparent;
-  color: rgb(92, 116, 87);
+  background-color: var(--accent-hover);
+  color: var(--on-accent);
   transform: translateY(-2px);
 }
 
@@ -573,7 +610,7 @@ td { font-size: 1vw; }
   border: none;
   cursor: pointer;
   font-size: 3rem;
-  color: rgb(92, 116, 87);
+  color: var(--accent);
   padding: 0 0.5rem;
   line-height: 1;
   opacity: 0.7;
@@ -595,13 +632,13 @@ td { font-size: 1vw; }
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background-color: rgba(92, 116, 87, 0.35);
+  background-color: #81768f;
   cursor: pointer;
   transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .juegos-dot.active {
-  background-color: rgb(92, 116, 87);
+  background-color: var(--accent);
   transform: scale(1.3);
 }
 

@@ -23,19 +23,6 @@ Array.from(navLinks).forEach((link) => {
   });
 });
 
-// PARALLAX DE FONDOS
-
-window.addEventListener('scroll', function () {
-  const bg1 = document.querySelector('.background-gradient');
-  const bg2 = document.querySelector('.navegacion-lateral-container');
-  const scrolled = window.scrollY;
-
-  const speed = -0.2;
-
-  bg1.style.backgroundPosition = `0px ${scrolled * speed}px`;
-  bg2.style.backgroundPosition = `0px ${scrolled * speed}px`;
-});
-
 // VIDEOS: PAUSAR/REANUDAR SEGUN VISIBILIDAD
 
 const observer = new IntersectionObserver((entries) => {
