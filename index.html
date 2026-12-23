@@ -1,11 +1,22 @@
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0;url=home_es.html">
     <title>Miguel GameDev Portfolio</title>
+    <script>
+        const preferredLanguages = navigator.languages?.length
+            ? navigator.languages
+            : [navigator.language || 'en'];
+        const language = preferredLanguages
+            .map(locale => locale.toLowerCase().split('-')[0])
+            .find(locale => locale === 'es' || locale === 'en') || 'en';
+
+        window.location.replace(`home_${language}.html${window.location.search}${window.location.hash}`);
+    </script>
 </head>
 <body>
-
+    <a href="home_es.html" hreflang="es">Español</a>
+    <a href="home_en.html" hreflang="en" lang="en">English</a>
 </body>
 </html>
