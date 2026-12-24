@@ -135,7 +135,7 @@
     "es": "Artista Técnico junior"
   },
   "exp1_info": {
-    "en": "- Worked on significant rendering optimizations for two 2D Unity games with different needs<br>-Worked closely with art team to design and produce VFX and Shaders<br>- Development of a project validation tool that runs checks to ensure proper development<br>- Creation of a tool to see detailed memory usage on runtime for Unity in WEBGL platfrom",
+    "en": "- Worked on significant rendering optimizations for two 2D Unity games with different needs<br>-Worked closely with art team to design and produce VFX and Shaders<br>- Development of a project validation tool that runs checks to ensure proper development<br>- Creation of a tool to see detailed memory usage on runtime for Unity in WEBGL platform",
     "es": "- Optimizacion del rendering significativa para dos juegos 2D en Unity con distintas necesidades<br>- Diseño y producción de VFX y Shaders<br>- Desarrollo de una tool de validación de proyecto, que ejecuta varias comprobaciones sobre el proyecto para asegurar un desarrollo con buenas prácticas<br>- Creación de un visor de memoria en uso detallada en runtime para Unity en plataforma WEBGL"
   },
 
